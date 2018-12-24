@@ -1,0 +1,37 @@
+<strong>Estructura HTML</strong>
+
+<pre><code><section>
+    <div class=“”ban-container”>
+        <div card>
+            <div class=“ban-row”>
+                <div class=“ban-col”>
+                    <html5>
+                 </div>
+             </div>
+         </div>
+    </div>
+</section></code></pre>
+
+<strong>Como nombrar los estilos CSS</strong>
+
+Estamos usando BEM para la creación de estilos:
+B (Block) E (Element) M (Modifier)
+
+Un ejemplo correcto de nombre de clase sería:
+
+ contenido--texto__color
+
+Los estilos CSS deben ser semánticos pero con nombres generales, no usar nombres de secciones o contenidos específicos, por ejemplo NO usar "fondosMutuos, Acciones, resumenInversiones", etc. Si usar "Contenido, subtítulo, botón, imagen", etc (semántico, pero general)
+
+
+<strong> Buenas prácticas<strong>
+
+* El principio base de las hojas de estilos es reutilizar los estilos en N páginas, no tener que hacer nuevos estilos por cada página nueva, la idea es buscar atributos que se repitan constantemente y definirlos en un repositorio que me permita generar menos código.
+
+* Para ordenar el código se deben usar los comentarios, no usemos clases para ése fin. 
+
+Clases solo para ordenar el código, en ese caso es adecuado comentar,  eliminar todas las etiquetas div class que no tengan una funcionalidad, y separar cada bloque de contenido con comentarios:
+
+<pre><code><!--Inicio de header -->
+<!--Fin de header --></code></pre>
+
