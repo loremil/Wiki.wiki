@@ -1,0 +1,15 @@
+Resoluciones de pantalla:
+
+Pantalla de desarrollo 1366 x 768
+Desktop 1440 x 1378
+Ipad 768 x 1024
+Iphone 6/7/8   375 x 667
+
+
+Resoluciones estándar para Sketch:
+
+Desktop 1440 x 1378
+Ipad 768 x 1024
+Móvil 750x1334  La resolución está al doble para preservar la calidad de la imagen ( 375x667)
+
+
