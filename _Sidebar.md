@@ -3,7 +3,7 @@
 Edición y optimización 
 [video cutter](https://online-video-cutter.com/)
 
-## # IMAGEN
+## IMAGEN
 
 Mockup [mockupworld](https://www.mockupworld.co)
 
