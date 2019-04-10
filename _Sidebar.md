@@ -1,4 +1,4 @@
-## # VIDEO
+## VIDEO
 
 Edición y optimización 
 [video cutter](https://online-video-cutter.com/)
