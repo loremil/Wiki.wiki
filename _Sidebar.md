@@ -11,6 +11,7 @@ Mockup [mockupworld](https://www.mockupworld.co)
 Banco de imágenes, vectores. [Freepik](https://www.freepik.es)
 Banco de imágenes,vectores, mockup. [Shutterstock](https://www.shutterstock.com)
 Mockup [Unblast](https://unblast.com/)
+Optimizar imágenes 
 
 ## CURSOS
 
