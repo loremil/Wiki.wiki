@@ -21,6 +21,6 @@ Convierte sketch en html https://zeplin.io/
 Git [Git primeros pasos](https://www.youtube.com/watch?v=zH3I1DZNovk&list=PL9xYXqvLX2kMUrXTvDY6GI2hgacfy0rId&index=1)
 
 LINKS DE INTERÉS
-
+Guias de estilo [styleguides](http://styleguides.io/)
 
 
