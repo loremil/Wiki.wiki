@@ -21,6 +21,7 @@ Convierte sketch en html https://zeplin.io/
 
 Git [Git primeros pasos](https://www.youtube.com/watch?v=zH3I1DZNovk&list=PL9xYXqvLX2kMUrXTvDY6GI2hgacfy0rId&index=1)
 Git comandos [Chuleta de comandos git](https://elbauldelprogramador.com/mini-tutorial-y-chuleta-de-comandos-git/)
+Guia de Markdown (Para dar formato a textos en Github) [Syntaxis básica](https://www.markdownguide.org/basic-syntax/)
 
 ## LINKS DE INTERÉS
 Guias de estilo [styleguides](http://styleguides.io/)
@@ -29,5 +30,6 @@ Guias de estilo [styleguides](http://styleguides.io/)
 Device metrics [Device metrics material](https://material.io/tools/devices/)
 Git flow [Primeros pasos con git flow](http://blog.semurat.es/2014/11/21/primeros-pasos-con-git-flow/)
 Escala de tipografías [Type scale](https://type-scale.com/)
+
 
 
