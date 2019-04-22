@@ -19,8 +19,11 @@ Convierte sketch en html https://zeplin.io/
 ## CURSOS
 
 Git [Git primeros pasos](https://www.youtube.com/watch?v=zH3I1DZNovk&list=PL9xYXqvLX2kMUrXTvDY6GI2hgacfy0rId&index=1)
+Git comandos [Chuleta de comandos git](https://elbauldelprogramador.com/mini-tutorial-y-chuleta-de-comandos-git/)
 
 LINKS DE INTERÉS
 Guias de estilo [styleguides](http://styleguides.io/)
+ 
+
 
 
