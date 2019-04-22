@@ -4,8 +4,9 @@ Edición y optimización
 [video cutter](https://online-video-cutter.com/)
 
 ## IMAGEN
-
 Mockup [mockupworld](https://www.mockupworld.co)
+Paletas de color [Generador de paletas de color COOLORS](https://coolors.co/)
+
 
 &nbsp;
 Banco de imágenes, vectores. [Freepik](https://www.freepik.es)
@@ -27,5 +28,6 @@ Guias de estilo [styleguides](http://styleguides.io/)
 ## FRONT
 Device metrics [Device metrics material](https://material.io/tools/devices/)
 Git flow [Primeros pasos con git flow](http://blog.semurat.es/2014/11/21/primeros-pasos-con-git-flow/)
+Escala de tipografías [Type scale](https://type-scale.com/)
 
 
