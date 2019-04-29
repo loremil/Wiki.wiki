@@ -85,9 +85,3 @@ es importarle darle privilegios si no no va a ejecutar este commit:
 	Sudo service ghost restar 
 (todo esto es lo que se va a ejecutar)
 
-
-
-
-
-
-
