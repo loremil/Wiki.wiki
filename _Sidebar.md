@@ -34,6 +34,6 @@ Escala de tipografías [Type scale](https://type-scale.com/)
 ## SISTEMAS
 
 Material Design [Material](https://material.io/)
-
+Design System [Design System construye el producto](https://octuweb.com/design-systems-diseno-construye-producto/)
 
 
