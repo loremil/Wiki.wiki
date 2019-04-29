@@ -57,7 +57,36 @@ Con esto github sabe que es mi compu y no me manda a cada rato meter la clave.
 
 **Gitignore** → no permitir que DS_store se pase al repositorio o cualquier archivo.
 	* touch .gitignore → se crea carpeta en el proyecto, el punto es porque es un archivo oculto. Puede estar en el local pero no en el repositorio
-Estos son los archivos que se deben evitar en un repositorio, lo que sucede es que git ignora subir todos estos archivos.
+
+**Hooks** → Es un mecanismo para activar scripts, cuando suceden ciertas acciones.
+Existen 17 hooks diferentes: ejp
+**Post-commit** → se activa cuando se hace git commit
+**Post-checkout** → cuando se realiza esta acción de cambio de branch o de commit.. 
+**Post-rewrite** → se activa cuando se edita un mensaje en un commit. Etc..
+Se puede configurar para realizar todo en un solo comando:
+* **cd proyecto  → ls -rf → .git**
+* **cd .git → ls **→ se visualizan todas las carpetas dentro de **.git** (la que interesa en hooks)
+* **cd hooks → ls** → se pueden visualizar algunos hooks que ya se están utilizando.
+* **touch post-commit** (se crea el hook post-commit)
+* **nano post-commit** (se puede escribir en post-commit) se abre un pequeño editor de texto dentro del terminal.
+*  **#!/bin/sh** (indica que es un shell script, es una buena practica)lo que se ponga aqui es lo que se va a ejecutar al colocar git commit -m “mensaje”
+	* git push origin master
+	* shh root@pagina.com (para que entre al servidor) ‘bash -s’ < deployment.sh 
+	* ctrl x (para salir) te pide guardar los cambios **y** (yes)
+* **cat post-commit** (es para que muestre lo que hay en post-commit)
+es importarle darle privilegios si no no va a ejecutar este commit:
+	* chmod +x post-commit
+* **cd ../../** para regresar a carpeta raíz 
+* **touch deployment.sh** (abre deployment.sh)
+* **en un editor de texto:** 
+	#!/bin/sh 
+	cd../var/www/ghost/content/themes/proyecto
+	git pull origin Develop
+	Sudo service ghost restar 
+(todo esto es lo que se va a ejecutar)
+
+
+
 
 
 
