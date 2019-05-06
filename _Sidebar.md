@@ -1,3 +1,7 @@
+## SKETCH
+
+Control de versiones Sketch [¡control-versiones-diseno-disenadores-como-desarrolladores](https://www.uifrommars.com/control-versiones-diseno-disenadores-como-desarrolladores/)
+
 ## VIDEO
 
 Edición y optimización 
