@@ -1,5 +1,7 @@
 ## SKETCH
 
+10 mandamientos [10 Mandamientos para usar símbolos en sketch](https://blog.interactius.com/los-10-mandamientos-para-usar-s%C3%ADmbolos-en-sketch-bee498d879b7)
+
 Control de versiones Sketch [¡control-versiones-diseno-disenadores-como-desarrolladores](https://www.uifrommars.com/control-versiones-diseno-disenadores-como-desarrolladores/)
 
 ## VIDEO
