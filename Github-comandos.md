@@ -22,8 +22,8 @@ Configuraciones básicas:
 * **git branch rama** → crear una rama
 * **git branch -D rama** → elimina una rama
 * **git merge rama** → fusión de una rama con otra.
-* * git checkout -b rama → se crea y se mueve a esta rama.
-	* git branch -l lista las ramas
+* **git checkout -b rama → se crea y se mueve a esta rama.
+* **git branch -l lista las ramas
 
 
 * **git remote** → vincula nuestro proyecto local con el proyecto remoto
