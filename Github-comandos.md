@@ -25,7 +25,6 @@ Configuraciones básicas:
 * **git checkout -b rama → se crea y se mueve a esta rama.
 * **git branch -l lista las ramas
 
-
 * **git remote** → vincula nuestro proyecto local con el proyecto remoto
 	* git remote add origin → agrega
 	* git remote remove origin → elimina
