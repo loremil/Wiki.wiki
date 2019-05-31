@@ -4,11 +4,13 @@ Configuraciones básicas:
 * **User** → git config --global user.name “gigi”
 * **Email** → git config --global user.email “gisselldigmar@...com”
 * **Color** → git config --global color.ui true
+
 * **git init**  → se hace sólo una vez y se activa una vez se haya llamado la carpeta en el terminal.
 * **git estatus** → indica el estado del proyecto si se ha modificado algo o sugerencia.
-* **git add** → Agrega archivs en específico o todos.
+* **git add** → Agrega archivos en específico o todos.
 	* git add index.html (Archivo en específico)
 	* git add -A (agrega todo).
+
 * **git commit -m “mensaje”** → (guarda los cambios)
 * **git checkout** → con este comando se puede viajar a través de nuestros commits o ramas.
 * **git reset** → elimina los commits.
@@ -21,6 +23,9 @@ Configuraciones básicas:
 * **git branch -D rama** → elimina una rama
 * **git merge rama** → fusión de una rama con otra.
 * * git checkout -b rama → se crea y se mueve a esta rama.
+	* git branch -l lista las ramas
+
+
 * **git remote** → vincula nuestro proyecto local con el proyecto remoto
 	* git remote add origin → agrega
 	* git remote remove origin → elimina
