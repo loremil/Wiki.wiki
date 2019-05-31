@@ -19,7 +19,7 @@ Configuraciones básicas:
 	* git reset --hard → elimina todo lo que hay en el commit.
 * **git log > commits.txt** → genera todos los commits en un archivo .txt
 * **git help** → ayuda a ver como funciona git y alguno de sus comandos.
-* **git branch rama** → crear una rama
+* **git branch rama** → crear una rama (se debe estar en la rama mas actualizada)
 * **git branch -D rama** → elimina una rama
 * **git merge rama** → fusión de una rama con otra.
 * **git checkout -b rama → se crea y se mueve a esta rama.
